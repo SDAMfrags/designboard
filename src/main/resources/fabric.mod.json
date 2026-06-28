@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "designboard",
+	"version": "${version}",
+	"name": "Design Board",
+	"description": "This mod is about Design board for different uses",
+	"authors": [
+		"SDAMfrags"
+	],
+	"contact": {
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/designboard/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.sda.designboard.DesignBoard"
+		],
+		"client": [
+			"net.sda.designboard.DesignBoardClient"
+		],
+		"fabric-datagen": [
+			"net.sda.designboard.DesignBoardDataGenerator"
+		]
+	},
+	"mixins": [
+		"designboard.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
